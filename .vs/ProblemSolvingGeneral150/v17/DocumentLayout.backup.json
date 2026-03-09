@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Problem Solving\\ProblemSolvingGeneral150\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D723B178-B05B-4A52-A040-74593B440415}|ProblemSolvingGeneral150.csproj|e:\\problem solving\\problemsolvinggeneral150\\removeduplicatesfromsortedarray.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D723B178-B05B-4A52-A040-74593B440415}|ProblemSolvingGeneral150.csproj|solutionrelative:removeduplicatesfromsortedarray.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D723B178-B05B-4A52-A040-74593B440415}|ProblemSolvingGeneral150.csproj|e:\\problem solving\\problemsolvinggeneral150\\removeelement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D723B178-B05B-4A52-A040-74593B440415}|ProblemSolvingGeneral150.csproj|solutionrelative:removeelement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D723B178-B05B-4A52-A040-74593B440415}|ProblemSolvingGeneral150.csproj|e:\\problem solving\\problemsolvinggeneral150\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D723B178-B05B-4A52-A040-74593B440415}|ProblemSolvingGeneral150.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D723B178-B05B-4A52-A040-74593B440415}|ProblemSolvingGeneral150.csproj|e:\\problem solving\\problemsolvinggeneral150\\palindromecheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D723B178-B05B-4A52-A040-74593B440415}|ProblemSolvingGeneral150.csproj|solutionrelative:palindromecheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D723B178-B05B-4A52-A040-74593B440415}|ProblemSolvingGeneral150.csproj|e:\\problem solving\\problemsolvinggeneral150\\greatestcommondivisor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D723B178-B05B-4A52-A040-74593B440415}|ProblemSolvingGeneral150.csproj|solutionrelative:greatestcommondivisor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D723B178-B05B-4A52-A040-74593B440415}|ProblemSolvingGeneral150.csproj|e:\\problem solving\\problemsolvinggeneral150\\binarysearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D723B178-B05B-4A52-A040-74593B440415}|ProblemSolvingGeneral150.csproj|solutionrelative:binarysearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RemoveDuplicatesfromSortedArray.cs",
+              "DocumentMoniker": "E:\\Problem Solving\\ProblemSolvingGeneral150\\RemoveDuplicatesfromSortedArray.cs",
+              "RelativeDocumentMoniker": "RemoveDuplicatesfromSortedArray.cs",
+              "ToolTip": "E:\\Problem Solving\\ProblemSolvingGeneral150\\RemoveDuplicatesfromSortedArray.cs",
+              "RelativeToolTip": "RemoveDuplicatesfromSortedArray.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T03:38:49.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PalindromeCheck.cs",
+              "DocumentMoniker": "E:\\Problem Solving\\ProblemSolvingGeneral150\\PalindromeCheck.cs",
+              "RelativeDocumentMoniker": "PalindromeCheck.cs",
+              "ToolTip": "E:\\Problem Solving\\ProblemSolvingGeneral150\\PalindromeCheck.cs",
+              "RelativeToolTip": "PalindromeCheck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T23:27:25.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GreatestCommonDivisor.cs",
+              "DocumentMoniker": "E:\\Problem Solving\\ProblemSolvingGeneral150\\GreatestCommonDivisor.cs",
+              "RelativeDocumentMoniker": "GreatestCommonDivisor.cs",
+              "ToolTip": "E:\\Problem Solving\\ProblemSolvingGeneral150\\GreatestCommonDivisor.cs",
+              "RelativeToolTip": "GreatestCommonDivisor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T22:29:38.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BinarySearch.cs",
+              "DocumentMoniker": "E:\\Problem Solving\\ProblemSolvingGeneral150\\BinarySearch.cs",
+              "RelativeDocumentMoniker": "BinarySearch.cs",
+              "ToolTip": "E:\\Problem Solving\\ProblemSolvingGeneral150\\BinarySearch.cs",
+              "RelativeToolTip": "BinarySearch.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwBkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T00:54:50.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RemoveElement.cs",
+              "DocumentMoniker": "E:\\Problem Solving\\ProblemSolvingGeneral150\\RemoveElement.cs",
+              "RelativeDocumentMoniker": "RemoveElement.cs",
+              "ToolTip": "E:\\Problem Solving\\ProblemSolvingGeneral150\\RemoveElement.cs",
+              "RelativeToolTip": "RemoveElement.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwCMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T07:51:47.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Problem Solving\\ProblemSolvingGeneral150\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\Problem Solving\\ProblemSolvingGeneral150\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T07:29:00.346Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
